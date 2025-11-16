@@ -1,0 +1,73 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+*.h5
+*.onnx
+
+# PyTorch weights
+*.pt
+*.pth
+
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+
+# -----------------------------
+# IDE / Editors
+# -----------------------------
+.idea/
+*.iml
+.vscode/
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+logs/
+wandb/
+runs/
+tensorboard/
+
+# -----------------------------
+# Data / Cache
+# -----------------------------
+.cache/
+tmp/
+temp/
+*.tmp
+
+# -----------------------------
+# OS
+# -----------------------------
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# -----------------------------
+# ML / YOLO / Debug
+# -----------------------------
+debug_outputs/
+runs/
+output/
+outputs/
+slices/
+slice/
+models/
+checkpoints/
+weights/
+saved_models/
+artifacts/
+
+# -----------------------------
+# File
+# -----------------------------
+where_to_move.txt
